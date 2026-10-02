@@ -1,7 +1,7 @@
 # Fernando Falci
 
 **Staff Software Engineer**
-Western Europe | +1 (302) 687 3667 | fernando@falci.me | falci.me
+Amsterdam | +1 (302) 687 3667 | contact@falci.me | falci.me
 linkedin.com/in/fernandofalci | github.com/Falci
 
 ---
@@ -14,7 +14,7 @@ Staff-level full-stack software engineer with 15+ years of experience across Typ
 
 ### Namebase.io | Staff Software Engineer
 
-2022 - Present | Web3 Handshake domain marketplace, crypto exchange, and registry platform.
+2022 - 2026 | Web3 Handshake domain marketplace, crypto exchange, and registry platform.
 
 - Owned the full technology roadmap for hns.id, the Web3 Handshake domain marketplace and resolution platform, leading a cross-functional remote team of smart contract engineers, backend developers, and UX designers.
 - Acted as the technical reference for the engineering org, owning architecture reviews and system-design decisions, setting coding and quality standards, and unblocking the team on the hardest protocol-level and scalability problems.
