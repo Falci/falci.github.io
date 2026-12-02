@@ -1,9 +1,9 @@
 <!doctype html>
-<html>
+<html lang="en" data-era="2026">
   <head>
     <meta charset="utf-8" />
     <meta name="author" content="Fernando Falci" />
-    <meta name="description" content="Falci's profile" />
+    <meta name="description" content="Fernando Falci, Staff Software Engineer in Amsterdam. Travel through 15 years of web design eras." />
     <meta property="og:type" content="profile" />
     <meta property="og:title" content="Fernando Falci" />
     <meta property="og:url" content="https://falci.me/" />
@@ -13,16 +13,10 @@
     <link rel="canonical" href="https://falci.me/" />
     <meta property="og:site_name" content="Fernando Falci" />
     <meta property="og:locale" content="en_US" />
-    <meta
-      property="og:description"
-      content="Fernando Falci - Full Stack Engineer with 15+ years of experience. React, Node.js, TypeScript."
-    />
+    <meta property="og:description" content="Fernando Falci - Staff Software Engineer with 15+ years of experience. TypeScript, React, Node.js, distributed systems." />
     <meta name="twitter:card" content="summary" />
     <meta name="twitter:title" content="Fernando Falci" />
-    <meta
-      name="twitter:description"
-      content="Full Stack Engineer with 15+ years of experience. React, Node.js, TypeScript."
-    />
+    <meta name="twitter:description" content="Staff Software Engineer with 15+ years of experience. TypeScript, React, Node.js, distributed systems." />
     <meta name="twitter:image" content="https://falci.me/images/me.jpeg" />
     <script type="application/ld+json">
       {
@@ -42,7 +36,7 @@
             "url": "https://falci.me",
             "image": "https://falci.me/images/me.jpeg",
             "email": "fernando@falci.me",
-            "jobTitle": "Sr. Software Engineer",
+            "jobTitle": "Staff Software Engineer",
             "address": {
               "@type": "PostalAddress",
               "addressLocality": "Amsterdam",
@@ -52,145 +46,339 @@
               "https://linkedin.com/in/fernandofalci",
               "https://github.com/Falci"
             ],
-            "knowsAbout": [
-              "React",
-              "TypeScript",
-              "Node.js",
-              "GraphQL",
-              "AWS",
-              "Handshake"
-            ]
+            "knowsAbout": ["React", "TypeScript", "Node.js", "GraphQL", "AWS", "Handshake"]
           }
         ]
       }
     </script>
-    <script
-      async
-      src="https://u.falci.me/script.js"
-      data-website-id="5d3212b5-f300-49a2-8906-9d2ec3bdce31"
-    ></script>
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, shrink-to-fit=no"
-    />
-    <!-- favicon -->
+    <script async src="https://u.falci.me/script.js" data-website-id="5d3212b5-f300-49a2-8906-9d2ec3bdce31"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="shortcut icon" href="/favicon.png" type="image/x-icon" />
-
     <title>Fernando Falci</title>
-    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Inter:wght@400..800&family=Kalam:wght@400;700&family=Roboto:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="eras.css" />
   </head>
 
   <body>
-    <div class="background">
-      <section class="card">
-        <div class="photo">
-          <img src="images/me.jpeg" alt="My photo here" />
-          <img
-            src="images/me.yellow.png"
-            alt="My photo yellow here"
-            class="yellow"
-          />
-        </div>
-        <div class="right">
-          <div class="info">
-            <div class="tooltip">
-              <span>Hello & welcome!</span>
+    <!-- ============ TIME MACHINE ============ -->
+    <nav class="tm" aria-label="Choose a design era">
+      <span class="tm-label">View this site as it would look in</span>
+      <ol class="tm-track">
+        <li><a href="#2010" data-era="2010"><b>2010</b><small>Web 2.0</small></a></li>
+        <li><a href="#2012" data-era="2012"><b>2012</b><small>Skeuomorphic</small></a></li>
+        <li><a href="#2014" data-era="2014"><b>2014</b><small>Bootstrap</small></a></li>
+        <li><a href="#2017" data-era="2017"><b>2017</b><small>Material</small></a></li>
+        <li><a href="#2021" data-era="2021"><b>2021</b><small>Tailwind</small></a></li>
+        <li><a href="#2026" data-era="2026"><b>Now</b><small>AI era</small></a></li>
+      </ol>
+      <p class="tm-caption" aria-live="polite">
+        <span data-for="2010">Back then: writing my first jQuery plugins</span>
+        <span data-for="2012">Back then: junior engineer at Elotech</span>
+        <span data-for="2014">Back then: software engineer at Matera</span>
+        <span data-for="2017">Back then: senior engineer at eDreams Odigeo</span>
+        <span data-for="2021">Back then: senior engineer at Adevinta</span>
+        <span data-for="2026">Today: staff engineer at CNN / Warner Bros. Discovery</span>
+      </p>
+    </nav>
+
+    <main>
+      <!-- ============ 2010 · WEB 2.0 ============ -->
+      <section class="era e2010" data-era="2010">
+        <div class="w2-sky">
+          <div class="w2-page">
+            <header class="w2-header">
+              <a class="w2-logo" href="#2010">falci<span>.me</span></a>
+              <span class="w2-beta">beta!</span>
+              <nav class="w2-nav">
+                <a href="#2010" class="on">Home</a>
+                <a href="/cv">Resume</a>
+                <a href="https://github.com/Falci">Projects</a>
+                <a href="mailto:contact@falci.me">Contact</a>
+              </nav>
+            </header>
+
+            <div class="w2-body">
+              <div class="w2-main">
+                <h1>Welcome to my homepage!</h1>
+                <div class="w2-profile">
+                  <div class="w2-photo"><div class="w2-loading"><img src="images/me.jpeg" alt="Fernando Falci" /></div></div>
+                  <div>
+                    <p>Hi there! I'm <strong>Fernando Falci</strong>, a <strong>Staff Software Engineer</strong> living in sunny(ish) <strong>Amsterdam</strong>.</p>
+                    <p>I build rich, social, <em>AJAX-powered</em> web applications: from slick user interfaces all the way down to scalable backends. 15+ years and counting!</p>
+                    <p class="w2-updated">Last updated: <span>today</span> &middot; <a href="/cv">Permalink</a></p>
+                  </div>
+                </div>
+                <div class="w2-actions">
+                  <a class="w2-btn" href="/cv"><i class="fa-solid fa-file-lines"></i> View my resume</a>
+                  <a class="w2-btn w2-green" href="mailto:contact@falci.me"><i class="fa-solid fa-envelope"></i> Contact me</a>
+                  <a class="w2-broken" href="/download/cv.pdf" title="btn_download_pdf.gif"><span class="w2-x" aria-hidden="true"></span>Download PDF</a>
+                </div>
+              </div>
+
+              <aside class="w2-side">
+                <div class="w2-box">
+                  <h3>Tag cloud</h3>
+                  <p class="w2-cloud">
+                    <a class="t3" href="/cv">JavaScript</a> <a class="t1" href="/cv">AJAX</a> <a class="t2" href="/cv">React</a>
+                    <a class="t5" href="/cv">TypeScript</a> <a class="t1" href="/cv">Backbone.js</a> <a class="t4" href="/cv">Node.js</a>
+                    <a class="t2" href="/cv">jQuery</a> <a class="t1" href="/cv">GraphQL</a> <a class="t3" href="/cv">AWS</a>
+                    <a class="t1" href="/cv">Angular</a> <a class="t2" href="/cv">Web 2.0</a> <a class="t1" href="/cv">mashups</a>
+                  </p>
+                </div>
+                <div class="w2-box">
+                  <h3>Find me on</h3>
+                  <ul class="w2-links">
+                    <li><a href="https://github.com/Falci"><i class="fa-brands fa-github"></i> GitHub</a></li>
+                    <li><a href="https://linkedin.com/in/fernandofalci"><i class="fa-brands fa-linkedin"></i> LinkedIn</a></li>
+                    <li><a href="http://stackoverflow.com/users/1247387/falci"><i class="fa-brands fa-stack-overflow"></i> Stack Overflow</a></li>
+                    <li><a href="https://twitter.com/fernandofalci"><i class="fa-brands fa-twitter"></i> Twitter</a></li>
+                    <li><a href="https://t.me/falci"><i class="fa-brands fa-telegram"></i> Telegram</a></li>
+                  </ul>
+                </div>
+              </aside>
             </div>
-            <h2 class="name">Fernando Falci</h2>
-            <div class="sub" id="role">Software Engineer & Coffee Addict</div>
 
-            <div class="flex">
-              <div class="photo">
-                <img src="images/me.jpeg" alt="My photo here" />
-              </div>
-              <div class="right">
-                <div class="row">
-                  <span class="left">Age</span>
-                  <span class="right" id="age">Calculating...</span>
-                </div>
-                <div class="row">
-                  <span class="left">Location</span>
-                  <span class="right">Amsterdam, Netherlands</span>
-                </div>
-                <div class="row">
-                  <span class="left">Email</span>
-                  <span class="right">
-                    <a href="mailto:contact@falci.me" title="Email"
-                      >contact@falci.me</a
-                    ></span
-                  >
-                </div>
-                <div class="row">
-                  <span class="left">Chat</span>
-                  <span class="right">
-                    <a
-                      href="https://t.me/falci"
-                      title="Telegram: @falci"
-                      style="color: #32afed"
-                      target="_blank"
-                      ><i class="fab fa-telegram" aria-hidden="true"></i>
-                    </a>
+            <footer class="w2-footer">
+              &copy; 2010 Fernando Falci &middot; Best viewed in Firefox 3.6 at 1024&times;768
+              <span class="w2-badges"><span>XHTML 1.0</span><span>CSS valid</span><span class="rss"><i class="fa-solid fa-rss"></i> RSS</span></span>
+            </footer>
+          </div>
+        </div>
+      </section>
 
-                    <a
-                      href="https://twitter.com/fernandofalci"
-                      title="Twitter: @fernandofalci"
-                      style="color: #1a91da"
-                      target="_blank"
-                      ><i class="fab fa-twitter" aria-hidden="true"></i> </a
-                  ></span>
-                </div>
-                <div class="row">
-                  <span class="left">CV</span>
-                  <span class="right">
-                    <a href="/cv"> Check it here</a>
-                  </span>
-                </div>
-              </div>
+      <!-- ============ 2012 · SKEUOMORPHIC ============ -->
+      <section class="era e2012" data-era="2012">
+        <header class="sk-leather">
+          <h1>Fernando Falci</h1>
+          <p>Staff Software Engineer &middot; Amsterdam</p>
+        </header>
+
+        <div class="sk-desk">
+          <figure class="sk-polaroid">
+            <span class="sk-tape"></span>
+            <img src="images/me.jpeg" alt="Fernando Falci" />
+            <figcaption>me, probably debugging</figcaption>
+          </figure>
+
+          <article class="sk-paper">
+            <h2>About me</h2>
+            <p>I'm a full-stack engineer with 15+ years of experience across TypeScript, React, Node.js and distributed backends.</p>
+            <p>I design scalable APIs and event-driven services, lead architecture across teams, and mentor engineers along the way.</p>
+            <div class="sk-actions">
+              <a class="sk-btn" href="/cv">Open my CV</a>
+              <a class="sk-btn sk-dark" href="/download/cv.pdf">Download PDF</a>
+            </div>
+          </article>
+
+          <div class="sk-settings">
+            <h3>Contacts</h3>
+            <ul class="sk-group">
+              <li><a href="mailto:contact@falci.me"><i class="fa-solid fa-envelope"></i>Email<span>contact@falci.me</span></a></li>
+              <li><a href="https://t.me/falci"><i class="fa-brands fa-telegram"></i>Telegram<span>@falci</span></a></li>
+              <li><a href="https://cal.falci.me"><i class="fa-solid fa-calendar"></i>Calendar<span>Book a call</span></a></li>
+            </ul>
+            <h3>Accounts</h3>
+            <ul class="sk-group">
+              <li><a href="https://github.com/Falci"><i class="fa-brands fa-github"></i>GitHub</a></li>
+              <li><a href="https://linkedin.com/in/fernandofalci"><i class="fa-brands fa-linkedin"></i>LinkedIn</a></li>
+              <li><a href="http://stackoverflow.com/users/1247387/falci"><i class="fa-brands fa-stack-overflow"></i>Stack Overflow</a></li>
+              <li><a href="https://codepen.io/Falci/"><i class="fa-brands fa-codepen"></i>CodePen</a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 2014 · BOOTSTRAP ============ -->
+      <section class="era e2014" data-era="2014">
+        <div class="bs-navbar">
+          <div class="bs-container bs-navbar-inner">
+            <a class="bs-brand" href="#2014">Fernando Falci</a>
+            <ul class="bs-nav">
+              <li class="active"><a href="#2014">Home</a></li>
+              <li><a href="/cv">CV</a></li>
+              <li><a href="https://github.com/Falci">GitHub</a></li>
+              <li><a href="mailto:contact@falci.me">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="bs-jumbotron">
+          <div class="bs-container bs-jumbo-inner">
+            <div>
+              <h1>Hello, world!</h1>
+              <p>I'm a Staff Software Engineer in Amsterdam. I build responsive, mobile-first web applications and the backends that power them.</p>
+              <p><a class="bs-btn bs-btn-primary bs-btn-lg" href="/cv">Learn more &raquo;</a></p>
+            </div>
+            <img class="bs-img-circle" src="images/me.jpeg" alt="Fernando Falci" />
+          </div>
+        </div>
+
+        <div class="bs-container">
+          <div class="bs-row">
+            <div class="bs-col">
+              <h2>Frontend</h2>
+              <p>TypeScript, React, Angular and good old JavaScript. Fast, accessible, internationalized interfaces built to scale across teams.</p>
+              <p><a class="bs-btn bs-btn-default" href="/cv">View details &raquo;</a></p>
+            </div>
+            <div class="bs-col">
+              <h2>Backend</h2>
+              <p>Node.js, GraphQL and AWS. Scalable APIs, data layers and event-driven services for fintech and crypto platforms.</p>
+              <p><a class="bs-btn bs-btn-default" href="/cv">View details &raquo;</a></p>
+            </div>
+            <div class="bs-col">
+              <h2>Leadership</h2>
+              <p>Driving technical strategy, leading org-wide architecture initiatives and mentoring engineers to grow.</p>
+              <p><a class="bs-btn bs-btn-default" href="/cv">View details &raquo;</a></p>
             </div>
           </div>
-          <footer>
-            <a href="https://github.com/Falci" title="Github" target="_blank">
-              <i class="fab fa-github" aria-hidden="true"></i>
-            </a>
-            <a
-              href="http://stackoverflow.com/users/1247387/falci"
-              title="Stack Overflow"
-              target="_blank"
-            >
-              <i class="fab fa-stack-overflow" aria-hidden="true"></i>
-            </a>
-            <a
-              href="https://calendly.com/falci/"
-              title="Calendly"
-              target="_blank"
-            >
-              <i class="fa fa-calendar" aria-hidden="true"></i>
-            </a>
-            <a href="https://codepen.io/Falci/" title="CodePen" target="_blank">
-              <i class="fab fa-codepen" aria-hidden="true"></i>
-            </a>
-            <a href="https://keybase.io/falci" title="Keybase" target="_blank">
-              <i class="fab fa-keybase" aria-hidden="true"></i>
-            </a>
-            <a
-              href="https://web.libera.chat/#ask-falci"
-              title="IRC"
-              target="_blank"
-              rel="me"
-            >
-              <i class="fa-regular fa-comments"></i>
-            </a>
-            <a
-              href="https://nosta.me/npub13c3efljydkv60vhnwjyxj7ptryeqjzx3wxm26l7gfe68zpheh32qpwnsz3"
-              title="Nostr"
-              target="_blank"
-            >
-              <img src="images/nostr.svg" width="20" />
-            </a>
+          <hr />
+          <footer class="bs-footer">
+            <p>&copy; Fernando Falci 2014</p>
+            <p class="bs-social">
+              <a href="https://github.com/Falci" title="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="https://linkedin.com/in/fernandofalci" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+              <a href="http://stackoverflow.com/users/1247387/falci" title="Stack Overflow"><i class="fa-brands fa-stack-overflow"></i></a>
+              <a href="https://codepen.io/Falci/" title="CodePen"><i class="fa-brands fa-codepen"></i></a>
+              <a href="https://keybase.io/falci" title="Keybase"><i class="fa-brands fa-keybase"></i></a>
+            </p>
           </footer>
         </div>
       </section>
-    </div>
-    <script src="script.js"></script>
+
+      <!-- ============ 2017 · MATERIAL ============ -->
+      <section class="era e2017" data-era="2017">
+        <header class="md-appbar">
+          <i class="fa-solid fa-bars"></i>
+          <span class="md-title">Fernando Falci</span>
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <i class="fa-solid fa-ellipsis-vertical"></i>
+        </header>
+        <div class="md-extended"></div>
+
+        <div class="md-content">
+          <article class="md-card md-profile">
+            <div class="md-card-head">
+              <img src="images/me.jpeg" alt="Fernando Falci" />
+              <div>
+                <h2>Fernando Falci</h2>
+                <p>Staff Software Engineer &middot; Amsterdam</p>
+              </div>
+            </div>
+            <p class="md-text">Full-stack engineer with 15+ years across TypeScript, React, Node.js and distributed systems. I design scalable APIs, lead architecture initiatives and mentor engineers.</p>
+            <div class="md-chips">
+              <span>TypeScript</span><span>React</span><span>Node.js</span><span>GraphQL</span><span>AWS</span><span>Angular</span>
+            </div>
+            <div class="md-actions">
+              <a href="/cv">View CV</a>
+              <a href="/download/cv.pdf">Download</a>
+            </div>
+          </article>
+
+          <article class="md-card md-list">
+            <h3>Get in touch</h3>
+            <a href="mailto:contact@falci.me"><i class="fa-solid fa-envelope"></i><span>Email<small>contact@falci.me</small></span></a>
+            <a href="https://t.me/falci"><i class="fa-brands fa-telegram"></i><span>Telegram<small>@falci</small></span></a>
+            <a href="https://github.com/Falci"><i class="fa-brands fa-github"></i><span>GitHub<small>github.com/Falci</small></span></a>
+            <a href="https://linkedin.com/in/fernandofalci"><i class="fa-brands fa-linkedin"></i><span>LinkedIn<small>in/fernandofalci</small></span></a>
+            <a href="https://cal.falci.me"><i class="fa-solid fa-calendar"></i><span>Schedule a call<small>cal.falci.me</small></span></a>
+          </article>
+        </div>
+
+        <a class="md-fab" href="mailto:contact@falci.me" title="Email me"><i class="fa-solid fa-pen"></i></a>
+      </section>
+
+      <!-- ============ 2021 · TAILWIND ============ -->
+      <section class="era e2021" data-era="2021">
+        <div class="tw-wrap">
+          <header class="tw-nav">
+            <a class="tw-logo" href="#2021"><span>F</span>falci</a>
+            <nav>
+              <a href="/cv">Experience</a>
+              <a href="https://github.com/Falci">Open source</a>
+              <a href="https://cal.falci.me">Book a call</a>
+            </nav>
+            <a class="tw-btn tw-btn-sm" href="mailto:contact@falci.me">Get in touch</a>
+          </header>
+
+          <div class="tw-hero">
+            <div>
+              <span class="tw-badge"><i></i>Based in Amsterdam</span>
+              <h1>Staff engineer building systems that scale.</h1>
+              <p>I'm Fernando, a staff engineer at CNN with 15+ years shipping TypeScript, React and Node.js across startups and large-scale platforms.</p>
+              <div class="tw-ctas">
+                <a class="tw-btn" href="/cv">Read my CV <span aria-hidden="true">&rarr;</span></a>
+                <a class="tw-btn tw-btn-ghost" href="https://github.com/Falci"><i class="fa-brands fa-github"></i> GitHub</a>
+              </div>
+            </div>
+            <div class="tw-photo"><img src="images/me.jpeg" alt="Fernando Falci" /></div>
+          </div>
+
+          <div class="tw-logos">
+            <p>Experience at</p>
+            <ul><li>CNN</li><li>Namebase</li><li>Adevinta</li><li>eDreams Odigeo</li><li>Matera</li></ul>
+          </div>
+
+          <div class="tw-features">
+            <div><span class="tw-ic"><i class="fa-solid fa-layer-group"></i></span><h3>Architecture</h3><p>Org-wide initiatives adopted across multiple teams.</p></div>
+            <div><span class="tw-ic"><i class="fa-solid fa-bolt"></i></span><h3>Full stack</h3><p>APIs, data layers and event-driven services, plus the UI on top.</p></div>
+            <div><span class="tw-ic"><i class="fa-solid fa-user-group"></i></span><h3>Mentoring</h3><p>Growing engineers and aligning tech with business goals.</p></div>
+          </div>
+
+          <footer class="tw-footer">
+            <span>&copy; 2021 Fernando Falci</span>
+            <span class="tw-social">
+              <a href="https://linkedin.com/in/fernandofalci" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+              <a href="https://github.com/Falci" title="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="https://t.me/falci" title="Telegram"><i class="fa-brands fa-telegram"></i></a>
+              <a href="https://nosta.me/npub13c3efljydkv60vhnwjyxj7ptryeqjzx3wxm26l7gfe68zpheh32qpwnsz3" title="Nostr"><img src="images/nostr.svg" width="16" alt="Nostr" /></a>
+            </span>
+          </footer>
+        </div>
+      </section>
+
+      <!-- ============ NOW · AI ERA ============ -->
+      <section class="era e2026" data-era="2026">
+        <div class="ai-glow" aria-hidden="true"></div>
+        <div class="ai-wrap">
+          <a class="ai-pill" href="/cv"><span>New</span> Fernando joined CNN as Staff Engineer &rarr;</a>
+          <h1>Engineering,<br /><em>reimagined.</em></h1>
+          <p class="ai-sub">Full-stack systems, distributed backends and technical strategy. Human-crafted for 15+ years, now with a sprinkle of AI.</p>
+
+          <div class="ai-ask">
+            <div class="ai-input"><i class="fa-solid fa-wand-magic-sparkles"></i><span>Ask anything about Fernando...</span><kbd>&#8984;K</kbd></div>
+            <div class="ai-chips">
+              <button type="button" data-q="0">What does he do?</button>
+              <button type="button" data-q="1">Where is he based?</button>
+              <button type="button" data-q="2">How do I reach him?</button>
+            </div>
+            <p class="ai-answer" hidden></p>
+          </div>
+
+          <div class="ai-bento">
+            <div class="ai-tile ai-me"><img src="images/me.jpeg" alt="Fernando Falci" /><span>Fernando Falci<small>Staff Software Engineer</small></span></div>
+            <div class="ai-tile ai-years"><b>15+</b><span>years shipping production software</span></div>
+            <div class="ai-tile ai-loc"><span class="ai-k">Location</span><p>Amsterdam, NL</p><i class="fa-solid fa-globe"></i></div>
+            <a class="ai-tile ai-cta" href="/cv"><span class="ai-k">Experience</span><p>Read the full CV</p><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            <div class="ai-tile ai-stack"><span class="ai-k">Stack</span><p>TypeScript &middot; React &middot; Node.js &middot; GraphQL &middot; AWS &middot; Event-driven &middot; Distributed systems</p></div>
+          </div>
+
+          <footer class="ai-footer">
+            <span>Built by a human. Probably.</span>
+            <span>
+              <a href="https://github.com/Falci" title="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="https://linkedin.com/in/fernandofalci" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+              <a href="https://t.me/falci" title="Telegram"><i class="fa-brands fa-telegram"></i></a>
+              <a href="https://web.libera.chat/#ask-falci" title="IRC" rel="me"><i class="fa-regular fa-comments"></i></a>
+              <a href="https://nosta.me/npub13c3efljydkv60vhnwjyxj7ptryeqjzx3wxm26l7gfe68zpheh32qpwnsz3" title="Nostr"><img src="images/nostr.svg" width="16" alt="Nostr" /></a>
+            </span>
+          </footer>
+        </div>
+      </section>
+    </main>
+
+    <script src="eras.js"></script>
   </body>
 </html>
