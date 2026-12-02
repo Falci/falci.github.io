@@ -348,7 +348,12 @@
           <p class="ai-sub">Full-stack systems, distributed backends and technical strategy. Human-crafted for 15+ years, now with a sprinkle of AI.</p>
 
           <div class="ai-ask">
-            <div class="ai-input"><i class="fa-solid fa-wand-magic-sparkles"></i><span>Ask anything about Fernando...</span><kbd>&#8984;K</kbd></div>
+            <form class="ai-input" action="#" autocomplete="off">
+              <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>
+              <input type="text" name="q" placeholder="Ask anything about Fernando..." aria-label="Ask anything about Fernando" maxlength="200" />
+              <kbd>&#8984;K</kbd>
+              <button type="submit" aria-label="Send"><i class="fa-solid fa-arrow-up"></i></button>
+            </form>
             <div class="ai-chips">
               <button type="button" data-q="0">What does he do?</button>
               <button type="button" data-q="1">Where is he based?</button>

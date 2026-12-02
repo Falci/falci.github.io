@@ -1559,8 +1559,121 @@ html[data-era='2010'] .w2-loading {
   color: #a78bfa;
 }
 
-.ai-input span {
+.ai-input {
+  margin: 0;
+  padding: 10px 10px 10px 18px;
+  cursor: text;
+  transition: box-shadow 0.3s;
+}
+
+.ai-input:focus-within {
+  box-shadow: 0 0 56px -6px rgba(124, 58, 237, 0.75);
+}
+
+.ai-input input {
   flex: 1;
+  min-width: 0;
+  padding: 6px 0;
+  font: 15px Geist, system-ui, sans-serif;
+  color: #ededf2;
+  background: none;
+  border: 0;
+  outline: none;
+}
+
+.ai-input input::placeholder {
+  color: #77778c;
+}
+
+.ai-input input:focus + kbd {
+  display: none;
+}
+
+.ai-input button {
+  flex: none;
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  color: #07070b;
+  cursor: pointer;
+  border: 0;
+  border-radius: 10px;
+  background: #ededf2;
+  transition: opacity 0.2s, transform 0.2s;
+}
+
+.ai-input button:hover {
+  transform: translateY(-1px);
+}
+
+.ai-input input:placeholder-shown ~ button {
+  opacity: 0.35;
+}
+
+.ai-input.busy button {
+  pointer-events: none;
+  opacity: 0.35;
+}
+
+/* fake "thinking" state */
+.ai-answer.thinking {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #9a9aae;
+}
+
+.ai-answer.thinking::before {
+  content: '';
+  flex: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: conic-gradient(#a78bfa, #60a5fa, #f472b6, #a78bfa);
+  -webkit-mask: radial-gradient(circle, transparent 4px, #000 5px);
+  mask: radial-gradient(circle, transparent 4px, #000 5px);
+  animation: ai-spin 0.9s linear infinite;
+}
+
+.ai-answer.thinking span {
+  background: linear-gradient(90deg, #77778c 0%, #ededf2 50%, #77778c 100%) 0 0 / 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: ai-shimmer 1.6s linear infinite;
+}
+
+@keyframes ai-spin {
+  to { transform: rotate(1turn); }
+}
+
+@keyframes ai-shimmer {
+  to { background-position: -200% 0; }
+}
+
+/* the punchline */
+.ai-answer.error {
+  color: #fecaca;
+  background: rgba(239, 68, 68, 0.08);
+  border-color: rgba(239, 68, 68, 0.35);
+}
+
+.ai-answer.error strong {
+  display: block;
+  margin-bottom: 4px;
+  color: #fca5a5;
+}
+
+.ai-answer.error small {
+  display: block;
+  margin-top: 8px;
+  font-size: 12px;
+  color: #b98f8f;
+}
+
+.ai-answer.error a {
+  color: #fca5a5;
 }
 
 .ai-input kbd {

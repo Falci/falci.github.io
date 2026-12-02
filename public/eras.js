@@ -47,12 +47,64 @@
     "Email contact@falci.me, ping @falci on Telegram, or book a slot at cal.falci.me."
   ];
   var out = document.querySelector('.ai-answer');
-  var timer;
+  var form = document.querySelector('.ai-input');
+  var input = form.querySelector('input');
+  var timer, steps = [];
+
+  function reset() {
+    clearInterval(timer);
+    steps.forEach(clearTimeout);
+    steps = [];
+    form.classList.remove('busy');
+    out.className = 'ai-answer';
+    out.hidden = false;
+  }
+
+  // Free-form questions: think hard, then run out of credits.
+  var thoughts = [
+    'Thinking...',
+    "Reading Fernando's commit history...",
+    'Cross-referencing 15 years of Stack Overflow answers...',
+    'Drafting a really good answer...'
+  ];
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!input.value.trim()) { input.focus(); return; }
+    reset();
+    form.classList.add('busy');
+    out.classList.add('thinking');
+    out.innerHTML = '<span></span>';
+    var label = out.firstChild;
+    var pace = reduce ? 0 : 1100;
+    thoughts.forEach(function (t, i) {
+      steps.push(setTimeout(function () { label.textContent = t; }, i * pace));
+    });
+    steps.push(setTimeout(function () {
+      var back = new Date(Date.now() + 5 * 36e5);
+      var hhmm = back.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+      reset();
+      out.classList.add('error');
+      out.innerHTML =
+        '<strong><i class="fa-solid fa-triangle-exclamation"></i> Usage limit reached</strong>' +
+        "You've run out of credits for today. Your limit resets at " + hhmm + ' (in 5 hours).' +
+        '<small>Error 429 &middot; insufficient_quota. In the meantime, the human version answers for free: ' +
+        '<a href="mailto:contact@falci.me">contact@falci.me</a></small>';
+      if (window.umami) window.umami.track('ai-out-of-credits');
+    }, thoughts.length * pace + (reduce ? 0 : 400)));
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k' && current === '2026') {
+      e.preventDefault();
+      input.focus();
+    }
+  });
+
   document.querySelectorAll('.ai-chips button').forEach(function (b) {
     b.addEventListener('click', function () {
       var text = answers[+b.dataset.q];
-      clearInterval(timer);
-      out.hidden = false;
+      reset();
       if (reduce) { out.textContent = text; return; }
       var n = 0;
       out.textContent = '';
