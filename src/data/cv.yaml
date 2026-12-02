@@ -211,12 +211,23 @@ skills:
 
 entries:
   - type: company
+    name: CNN / Warner Bros. Discovery
+    url: https://www.cnn.com
+    role: 'Staff Software Engineer'
+    description: 'Global news network, part of Warner Bros. Discovery. Amsterdam office.'
+    start: 2026
+    end: null
+    bullets:
+      - text: 'Member of the Experimentation team, building the internal tools that power A/B testing across CNN.'
+        tags: [a-b-testing, experimentation, typescript, product]
+
+  - type: company
     name: Namebase.io
     url: https://www.namebase.io
     role: 'Staff Software Engineer'
     description: 'Web3 Handshake domain marketplace, crypto exchange, and registry platform.'
     start: 2022
-    end: null
+    end: 2026
     bullets:
       - text: 'Owned the full technology roadmap for hns.id, the Web3 Handshake domain marketplace and resolution platform, leading a cross-functional remote team of smart contract engineers, backend developers, and UX designers.'
         tags:

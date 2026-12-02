@@ -59,11 +59,13 @@ const ExperienceItem = ({
       </div>
       <div className="text-xs text-gray-500 whitespace-nowrap ml-4 mt-1 print:text-gray-700">{period}</div>
     </div>
-    <ul className="text-sm print:text-[11px] text-gray-600 print:text-gray-800 flex flex-col gap-1.5 print:gap-0.5 mt-1 print:mt-0.5 pl-3 border-l border-gray-200 print:leading-[1.35]">
-      {bullets.map((b, i) => (
-        <li key={i} className="text-justify">{b}</li>
-      ))}
-    </ul>
+    {bullets.length > 0 && (
+      <ul className="text-sm print:text-[11px] text-gray-600 print:text-gray-800 flex flex-col gap-1.5 print:gap-0.5 mt-1 print:mt-0.5 pl-3 border-l border-gray-200 print:leading-[1.35]">
+        {bullets.map((b, i) => (
+          <li key={i} className="text-justify">{b}</li>
+        ))}
+      </ul>
+    )}
   </li>
 );
 
@@ -202,8 +204,8 @@ export const Page = () => (
             <p>
               Career highlights include leading the Backbone-to-React migration at eDreams (10k+ DAU,
               zero downtime), architecting a micro-frontend platform at Adevinta (one of Europe's
-              largest marketplace groups), and most recently serving as CTO of Namebase.io, the largest
-              platform in the Handshake blockchain ecosystem.
+              largest marketplace groups), and serving as CTO of Namebase.io, the largest platform in the
+              Handshake blockchain ecosystem. Now a Staff Software Engineer at CNN / Warner Bros. Discovery.
             </p>
           </div>
         </section>
@@ -212,6 +214,19 @@ export const Page = () => (
         <section>
           <MainSectionTitle>Work Experience</MainSectionTitle>
           <ul className="flex flex-col gap-6 print:gap-1.5">
+
+            <ExperienceItem
+              company={
+                <a href="https://www.cnn.com" className="hover:text-sky-800 transition-colors">
+                  CNN / Warner Bros. Discovery
+                </a>
+              }
+              role="Staff Software Engineer"
+              period="Oct 2026 – Present"
+              bullets={[
+                'Member of the Experimentation team, building the internal tools that power A/B testing across CNN.',
+              ]}
+            />
 
             <ExperienceItem
               company={

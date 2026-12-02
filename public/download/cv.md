@@ -1,7 +1,7 @@
 # Fernando Falci
 
-**Staff Software Engineer**
-Amsterdam | +1 (302) 687 3667 | contact@falci.me | falci.me
+**Staff Software Engineer**  
+Amsterdam | +1 (302) 687 3667 | contact@falci.me | falci.me  
 linkedin.com/in/fernandofalci | github.com/Falci
 
 ---
@@ -11,6 +11,12 @@ Staff-level full-stack software engineer with 15+ years of experience across Typ
 ---
 
 ## Experience
+
+### CNN / Warner Bros. Discovery | Staff Software Engineer
+
+Oct 2026 - Present | Amsterdam | Global news network, part of Warner Bros. Discovery.
+
+- Member of the Experimentation team, building the internal tools that power A/B testing across CNN.
 
 ### Namebase.io | Staff Software Engineer
 
