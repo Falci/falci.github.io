@@ -57,18 +57,48 @@
     <title>Fernando Falci</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Inter:wght@400..800&family=Kalam:wght@400;700&family=Roboto:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Inter:wght@400..800&family=Roboto:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
     <link rel="stylesheet" href="eras.css" />
   </head>
 
   <body>
+    <!-- 16px icons in the spirit of famfamfam Silk (original drawings) -->
+    <svg class="si-sprite" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="g-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe2ff" /><stop offset="1" stop-color="#3d84d6" /></linearGradient>
+        <linearGradient id="g-yellow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6b0" /><stop offset="1" stop-color="#f0b419" /></linearGradient>
+        <linearGradient id="g-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c6f28d" /><stop offset="1" stop-color="#4ea81a" /></linearGradient>
+        <linearGradient id="g-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffaa98" /><stop offset="1" stop-color="#d4321e" /></linearGradient>
+        <linearGradient id="g-gray" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" /><stop offset="1" stop-color="#cdd6e0" /></linearGradient>
+        <linearGradient id="g-brown" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0c48a" /><stop offset="1" stop-color="#a8652a" /></linearGradient>
+        <linearGradient id="g-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe7cc" /><stop offset="1" stop-color="#eaa977" /></linearGradient>
+      </defs>
+      <symbol id="si-house" viewBox="0 0 16 16"><rect x="3.5" y="7.5" width="9" height="7" fill="#fffbea" stroke="#9c7b4a" /><rect x="7" y="10.5" width="2.5" height="4" fill="url(#g-brown)" stroke="#6b3d14" stroke-width=".6" /><path d="M1 8.5 8 2l7 6.5" fill="url(#g-red)" stroke="#8a1f12" stroke-linejoin="round" /></symbol>
+      <symbol id="si-user" viewBox="0 0 16 16"><path d="M2.5 15c0-4 2.4-5.6 5.5-5.6s5.5 1.6 5.5 5.6z" fill="url(#g-blue)" stroke="#1f4f8f" /><circle cx="8" cy="5.2" r="3.3" fill="url(#g-skin)" stroke="#a0643c" /></symbol>
+      <symbol id="si-briefcase" viewBox="0 0 16 16"><rect x="5.5" y="2.5" width="5" height="3" rx="1" fill="none" stroke="#6b3d14" stroke-width="1.2" /><rect x="1.5" y="5" width="13" height="9" rx="1.5" fill="url(#g-brown)" stroke="#6b3d14" /><rect x="7" y="8" width="2" height="2" fill="#ffd54a" stroke="#6b3d14" stroke-width=".5" /></symbol>
+      <symbol id="si-world" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5" fill="url(#g-blue)" stroke="#1d5aa0" /><path d="M3.6 5.2c1.4-1.2 3.2-.4 3 1.2-.2 1.2-1.8 1-1.8 2.8 0 1.2-1.4 1.6-2 .2-.4-1.2-.2-3.2.8-4.2zM9 3c1.8.4 3.4 1.6 3 3.2-.4 1.2-2 .2-2.4 1.8-.2 1.2 1.2 1.8 2.6 2.2-.8 1.6-2.8 2.6-3.2 1-.4-1.4-1.4-2.2-.6-3.8.6-1.2-1-2.6.6-4.4z" fill="url(#g-green)" /><ellipse cx="6" cy="4.4" rx="2.6" ry="1.2" fill="#fff" opacity=".35" /></symbol>
+      <symbol id="si-email" viewBox="0 0 16 16"><rect x="1.5" y="3.5" width="13" height="9" rx=".5" fill="url(#g-gray)" stroke="#7d8a99" /><path d="m1.8 3.8 6.2 5.4 6.2-5.4" fill="none" stroke="#7d8a99" /></symbol>
+      <symbol id="si-calendar" viewBox="0 0 16 16"><rect x="1.5" y="2.5" width="13" height="12" fill="#fff" stroke="#7d8a99" /><rect x="1.5" y="2.5" width="13" height="3.5" fill="url(#g-red)" stroke="#8a1f12" /><rect x="4" y="1" width="1.5" height="3" fill="#555" /><rect x="10.5" y="1" width="1.5" height="3" fill="#555" /><path d="M4 8.5h2M7 8.5h2M10 8.5h2M4 11h2M7 11h2M10 11h2" stroke="#9aa7b5" stroke-width="1.4" /></symbol>
+      <symbol id="si-pdf" viewBox="0 0 16 16"><path d="M3.5 1.5H10l3 3v10H3.5z" fill="#fff" stroke="#8a96a4" /><path d="M10 1.5v3h3" fill="#dde3ea" stroke="#8a96a4" /><rect x="1.5" y="8.5" width="9.5" height="5" rx="1" fill="url(#g-red)" stroke="#8a1f12" /><path d="M3.2 11h6" stroke="#fff" stroke-width="1.4" stroke-dasharray="1.6 .6" /></symbol>
+      <symbol id="si-information" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5" fill="url(#g-blue)" stroke="#1d5aa0" /><rect x="7.1" y="7" width="1.8" height="5" fill="#fff" /><circle cx="8" cy="4.8" r="1.1" fill="#fff" /></symbol>
+      <symbol id="si-tick" viewBox="0 0 16 16"><path d="m2.2 8.6 3.9 3.9 7.7-8.8" fill="none" stroke="#2f7d12" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" /><path d="m2.2 8.6 3.9 3.9 7.7-8.8" fill="none" stroke="url(#g-green)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></symbol>
+      <symbol id="si-lightbulb" viewBox="0 0 16 16"><path d="M8 1.5a4.6 4.6 0 0 0-2.6 8.4V11h5.2V9.9A4.6 4.6 0 0 0 8 1.5z" fill="url(#g-yellow)" stroke="#b07d00" /><rect x="5.5" y="11" width="5" height="3.5" rx=".8" fill="url(#g-gray)" stroke="#7d8a99" /><path d="M5.8 12.7h4.4" stroke="#7d8a99" stroke-width=".6" /></symbol>
+      <symbol id="si-link" viewBox="0 0 16 16"><rect x="1.2" y="5.6" width="8" height="4.8" rx="2.4" fill="none" stroke="#6c7a89" stroke-width="1.8" /><rect x="6.8" y="5.6" width="8" height="4.8" rx="2.4" fill="none" stroke="#9fb0c2" stroke-width="1.8" /></symbol>
+      <symbol id="si-star" viewBox="0 0 16 16"><path d="m8 1.2 2 4.3 4.7.6-3.4 3.2.9 4.7L8 11.7 3.8 14l.9-4.7-3.4-3.2 4.7-.6z" fill="url(#g-yellow)" stroke="#b07d00" stroke-linejoin="round" /></symbol>
+      <symbol id="si-star-off" viewBox="0 0 16 16"><path d="m8 1.2 2 4.3 4.7.6-3.4 3.2.9 4.7L8 11.7 3.8 14l.9-4.7-3.4-3.2 4.7-.6z" fill="url(#g-gray)" stroke="#a3aebb" stroke-linejoin="round" /></symbol>
+      <symbol id="si-clock" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5" fill="url(#g-gray)" stroke="#6c7a89" /><path d="M8 4v4h3" fill="none" stroke="#333" stroke-width="1.3" stroke-linecap="round" /></symbol>
+      <symbol id="si-comment" viewBox="0 0 16 16"><path d="M2.5 2.5h11a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1H7l-3.5 3v-3h-1a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1z" fill="url(#g-gray)" stroke="#7d8a99" stroke-linejoin="round" /><path d="M4 5.5h8M4 8h6" stroke="#9aa7b5" /></symbol>
+      <symbol id="si-application" viewBox="0 0 16 16"><rect x="1.5" y="2.5" width="13" height="11" fill="#fff" stroke="#4d73a1" /><rect x="1.5" y="2.5" width="13" height="3" fill="url(#g-blue)" stroke="#4d73a1" /></symbol>
+      <symbol id="si-folder" viewBox="0 0 16 16"><path d="M1.5 3.5H6L7.5 5h7v9h-13z" fill="url(#g-yellow)" stroke="#b07d00" stroke-linejoin="round" /><path d="M1.5 7h13" stroke="#fff" stroke-opacity=".7" /></symbol>
+      <symbol id="si-add" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5" fill="url(#g-green)" stroke="#2f7d12" /><path d="M8 4.5v7M4.5 8h7" stroke="#fff" stroke-width="2" /></symbol>
+    </svg>
     <!-- ============ TIME MACHINE ============ -->
     <nav class="tm" aria-label="Choose a design era">
       <span class="tm-label">View this site as it would look in</span>
       <ol class="tm-track">
         <li><a href="#2010" data-era="2010"><b>2010</b><small>Web 2.0</small></a></li>
-        <li><a href="#2012" data-era="2012"><b>2012</b><small>Skeuomorphic</small></a></li>
+        <li><a href="#2012" data-era="2012"><b>2012</b><small>jQuery UI</small></a></li>
         <li><a href="#2014" data-era="2014"><b>2014</b><small>Bootstrap</small></a></li>
         <li><a href="#2017" data-era="2017"><b>2017</b><small>Material</small></a></li>
         <li><a href="#2021" data-era="2021"><b>2021</b><small>Tailwind</small></a></li>
@@ -149,45 +179,94 @@
         </div>
       </section>
 
-      <!-- ============ 2012 · SKEUOMORPHIC ============ -->
+      <!-- ============ 2012 · JQUERY UI + SILK ICONS ============ -->
       <section class="era e2012" data-era="2012">
-        <header class="sk-leather">
-          <h1>Fernando Falci</h1>
-          <p>Staff Software Engineer &middot; Amsterdam</p>
-        </header>
+        <div class="ui-app">
+          <header class="ui-top">
+            <a class="ui-logo" href="#2012"><svg class="si"><use href="#si-application" /></svg><b>Falci</b>Online <small>v2.1</small></a>
+            <p class="ui-user"><svg class="si"><use href="#si-user" /></svg> Welcome, <b>guest</b> &nbsp;|&nbsp; <a href="/cv">My CV</a> &nbsp;|&nbsp; <a href="mailto:contact@falci.me">Contact</a></p>
+          </header>
 
-        <div class="sk-desk">
-          <figure class="sk-polaroid">
-            <span class="sk-tape"></span>
-            <img src="images/me.jpeg" alt="Fernando Falci" />
-            <figcaption>me, probably debugging</figcaption>
-          </figure>
+          <ul class="ui-tabs">
+            <li class="active"><a href="#2012"><svg class="si"><use href="#si-house" /></svg>Overview</a></li>
+            <li><a href="/cv"><svg class="si"><use href="#si-briefcase" /></svg>Experience</a></li>
+            <li><a href="https://github.com/Falci"><svg class="si"><use href="#si-folder" /></svg>Projects</a></li>
+            <li><a href="mailto:contact@falci.me"><svg class="si"><use href="#si-email" /></svg>Contact</a></li>
+          </ul>
 
-          <article class="sk-paper">
-            <h2>About me</h2>
-            <p>I'm a full-stack engineer with 15+ years of experience across TypeScript, React, Node.js and distributed backends.</p>
-            <p>I design scalable APIs and event-driven services, lead architecture across teams, and mentor engineers along the way.</p>
-            <div class="sk-actions">
-              <a class="sk-btn" href="/cv">Open my CV</a>
-              <a class="sk-btn sk-dark" href="/download/cv.pdf">Download PDF</a>
+          <div class="ui-body">
+            <aside class="ui-sidebar">
+              <div class="ui-widget">
+                <div class="ui-widget-header">Quick links</div>
+                <ul class="ui-menu">
+                  <li><a href="/cv"><svg class="si"><use href="#si-user" /></svg>View CV online</a></li>
+                  <li><a href="/download/cv.pdf"><svg class="si"><use href="#si-pdf" /></svg>Download CV (PDF)</a></li>
+                  <li><a href="mailto:contact@falci.me"><svg class="si"><use href="#si-email" /></svg>Send an email</a></li>
+                  <li><a href="https://cal.falci.me"><svg class="si"><use href="#si-calendar" /></svg>Book a call</a></li>
+                </ul>
+              </div>
+              <div class="ui-widget">
+                <div class="ui-widget-header">Elsewhere</div>
+                <ul class="ui-menu">
+                  <li><a href="https://github.com/Falci"><svg class="si"><use href="#si-folder" /></svg>GitHub</a></li>
+                  <li><a href="https://linkedin.com/in/fernandofalci"><svg class="si"><use href="#si-briefcase" /></svg>LinkedIn</a></li>
+                  <li><a href="http://stackoverflow.com/users/1247387/falci"><svg class="si"><use href="#si-comment" /></svg>Stack Overflow</a></li>
+                  <li><a href="https://codepen.io/Falci/"><svg class="si"><use href="#si-application" /></svg>CodePen</a></li>
+                  <li><a href="https://t.me/falci"><svg class="si"><use href="#si-comment" /></svg>Telegram</a></li>
+                  <li><a href="https://keybase.io/falci"><svg class="si"><use href="#si-link" /></svg>Keybase</a></li>
+                </ul>
+              </div>
+              <p class="ui-online"><svg class="si"><use href="#si-world" /></svg>Who's online: <b>1</b> guest</p>
+            </aside>
+
+            <div class="ui-main">
+              <div class="ui-highlight">
+                <svg class="si"><use href="#si-lightbulb" /></svg>
+                <p><b>New!</b> Fernando is now a Staff Software Engineer at CNN / Warner Bros. Discovery. <a href="/cv">Read more &raquo;</a></p>
+              </div>
+
+              <div class="ui-widget">
+                <div class="ui-widget-header">Profile</div>
+                <div class="ui-profile">
+                  <img src="images/me.jpeg" alt="Fernando Falci" />
+                  <table class="ui-props">
+                    <tr><th><svg class="si"><use href="#si-user" /></svg>Name</th><td>Fernando Falci</td></tr>
+                    <tr><th><svg class="si"><use href="#si-briefcase" /></svg>Role</th><td>Staff Software Engineer</td></tr>
+                    <tr><th><svg class="si"><use href="#si-world" /></svg>Location</th><td>Amsterdam, Netherlands</td></tr>
+                    <tr><th><svg class="si"><use href="#si-clock" /></svg>Experience</th><td>15+ years</td></tr>
+                    <tr><th><svg class="si"><use href="#si-email" /></svg>Email</th><td><a href="mailto:contact@falci.me">contact@falci.me</a></td></tr>
+                    <tr><th><svg class="si"><use href="#si-calendar" /></svg>Meetings</th><td><a href="https://cal.falci.me">cal.falci.me</a></td></tr>
+                  </table>
+                </div>
+                <div class="ui-buttons">
+                  <a class="ui-btn" href="/download/cv.pdf"><svg class="si"><use href="#si-pdf" /></svg>Download CV</a>
+                  <a class="ui-btn" href="mailto:contact@falci.me"><svg class="si"><use href="#si-email" /></svg>Send message</a>
+                  <a class="ui-btn" href="https://cal.falci.me"><svg class="si"><use href="#si-add" /></svg>Book a call</a>
+                </div>
+              </div>
+
+              <div class="ui-widget">
+                <div class="ui-widget-header">Skills <span>(showing 1-7 of 42)</span></div>
+                <div class="ui-grid-wrap">
+                  <table class="ui-grid">
+                    <thead><tr><th>Skill</th><th>Area</th><th>Rating</th><th>Status</th></tr></thead>
+                    <tbody>
+                      <tr><td>TypeScript</td><td>Frontend &amp; backend</td><td class="ui-stars"><svg class="si"><use href="#si-star" /></svg><svg class="si"><use href="#si-star" /></svg><svg class="si"><use href="#si-star" /></svg><svg class="si"><use href="#si-star" /></svg><svg class="si"><use href="#si-star" /></svg></td><td><svg class="si"><use href="#si-tick" /></svg>Active</td></tr>
+                      <tr><td>React</td><td>Frontend</td><td class="ui-stars"><svg class="si"><use href="#si-star" /></svg><svg class="si"><use href="#si-star" /></svg><svg class="si"><use href="#si-star" /></svg><svg class="si"><use href="#si-star" /></svg><svg class="si"><use href="#si-star" /></svg></td><td><svg class="si"><use href="#si-tick" /></svg>Active</td></tr>
+                      <tr><td>Node.js</td><td>Backend</td><td class="ui-stars"><svg class="si"><use href="#si-star" /></svg><svg class="si"><use href="#si-star" /></svg><svg class="si"><use href="#si-star" /></svg><svg class="si"><use href="#si-star" /></svg><svg class="si"><use href="#si-star" /></svg></td><td><svg class="si"><use href="#si-tick" /></svg>Active</td></tr>
+                      <tr><td>Distributed systems</td><td>Architecture</td><td class="ui-stars"><svg class="si"><use href="#si-star" /></svg><svg class="si"><use href="#si-star" /></svg><svg class="si"><use href="#si-star" /></svg><svg class="si"><use href="#si-star" /></svg><svg class="si"><use href="#si-star-off" /></svg></td><td><svg class="si"><use href="#si-tick" /></svg>Active</td></tr>
+                      <tr><td>GraphQL</td><td>APIs</td><td class="ui-stars"><svg class="si"><use href="#si-star" /></svg><svg class="si"><use href="#si-star" /></svg><svg class="si"><use href="#si-star" /></svg><svg class="si"><use href="#si-star" /></svg><svg class="si"><use href="#si-star-off" /></svg></td><td><svg class="si"><use href="#si-tick" /></svg>Active</td></tr>
+                      <tr><td>PHP</td><td>Backend</td><td class="ui-stars"><svg class="si"><use href="#si-star" /></svg><svg class="si"><use href="#si-star" /></svg><svg class="si"><use href="#si-star" /></svg><svg class="si"><use href="#si-star" /></svg><svg class="si"><use href="#si-star-off" /></svg></td><td><svg class="si"><use href="#si-clock" /></svg>Retired</td></tr>
+                      <tr><td>jQuery</td><td>Frontend</td><td class="ui-stars"><svg class="si"><use href="#si-star" /></svg><svg class="si"><use href="#si-star" /></svg><svg class="si"><use href="#si-star" /></svg><svg class="si"><use href="#si-star" /></svg><svg class="si"><use href="#si-star" /></svg></td><td><svg class="si"><use href="#si-clock" /></svg>Retired</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div class="ui-pager"><span>&laquo; First</span><span>&lsaquo; Prev</span><b>1</b><a href="/cv">2</a><a href="/cv">3</a><span>&hellip;</span><a href="/cv">7</a><a href="/cv">Next &rsaquo;</a></div>
+              </div>
             </div>
-          </article>
-
-          <div class="sk-settings">
-            <h3>Contacts</h3>
-            <ul class="sk-group">
-              <li><a href="mailto:contact@falci.me"><i class="fa-solid fa-envelope"></i>Email<span>contact@falci.me</span></a></li>
-              <li><a href="https://t.me/falci"><i class="fa-brands fa-telegram"></i>Telegram<span>@falci</span></a></li>
-              <li><a href="https://cal.falci.me"><i class="fa-solid fa-calendar"></i>Calendar<span>Book a call</span></a></li>
-            </ul>
-            <h3>Accounts</h3>
-            <ul class="sk-group">
-              <li><a href="https://github.com/Falci"><i class="fa-brands fa-github"></i>GitHub</a></li>
-              <li><a href="https://linkedin.com/in/fernandofalci"><i class="fa-brands fa-linkedin"></i>LinkedIn</a></li>
-              <li><a href="http://stackoverflow.com/users/1247387/falci"><i class="fa-brands fa-stack-overflow"></i>Stack Overflow</a></li>
-              <li><a href="https://codepen.io/Falci/"><i class="fa-brands fa-codepen"></i>CodePen</a></li>
-            </ul>
           </div>
+
+          <footer class="ui-footer">&copy; 2012 Fernando Falci &middot; Powered by jQuery 1.7.2 &amp; jQuery UI 1.8.18 &middot; Page generated in 0.042s</footer>
         </div>
       </section>
 
