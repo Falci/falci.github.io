@@ -99,7 +99,7 @@ export const Page = () => (
             <ul className="flex flex-col gap-2 print:gap-0.5 text-sm print:text-[11px]">
               <li className="flex gap-2 items-center">
                 <FaPhone className="text-sky-400 shrink-0" size={12} />
-                <span>+1 (302) 687 3667</span>
+                <span>+31 615 744583</span>
               </li>
               <li className="flex gap-2 items-center">
                 <FaEnvelope className="text-sky-400 shrink-0" size={12} />
@@ -111,7 +111,7 @@ export const Page = () => (
               </li>
               <li className="flex gap-2 items-center">
                 <FaMapPin className="text-sky-400 shrink-0" size={12} />
-                <span>Costa Rica</span>
+                <span>Amsterdam, Netherlands</span>
               </li>
               <li className="flex gap-2 items-center">
                 <FaLinkedin className="text-sky-400 shrink-0" size={12} />

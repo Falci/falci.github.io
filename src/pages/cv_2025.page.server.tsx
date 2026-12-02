@@ -39,7 +39,7 @@ export const Page = () => (
               </li>
               <li className="flex gap-2 items-center">
                 <FaMapPin className="text-xs" />
-                <span>Costa Rica 🇨🇷</span>
+                <span>Amsterdam 🇳🇱</span>
               </li>
             </ul>
           </section>

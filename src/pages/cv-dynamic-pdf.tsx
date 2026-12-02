@@ -335,7 +335,7 @@ export const CVDocument = ({
             <Text style={s.sidebarSectionTitle}>Contact</Text>
             <View style={s.contactRow}>
               <SidebarIcon icon="phone" />
-              <Text style={s.contactText}>+1 (302) 687 3667</Text>
+              <Text style={s.contactText}>+31 615 744583</Text>
             </View>
             <View style={s.contactRow}>
               <SidebarIcon icon="envelope" />

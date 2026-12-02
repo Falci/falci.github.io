@@ -1,7 +1,7 @@
 # Fernando Falci
 
 **Staff Software Engineer**  
-Amsterdam | +1 (302) 687 3667 | contact@falci.me | falci.me  
+Amsterdam | +31 615 744583 | contact@falci.me | falci.me  
 linkedin.com/in/fernandofalci | github.com/Falci
 
 ---
