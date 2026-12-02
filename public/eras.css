@@ -2026,3 +2026,99 @@ html[data-era='2010'] .w2-loading {
 @media (prefers-reduced-motion: reduce) {
   .ai-glow { animation: none; }
 }
+
+/* ==========================================================
+   Fake instant messengers (ICQ in 2010, MSN in 2012)
+   click / focus shows a status bubble, goes nowhere
+   ========================================================== */
+
+.im-fake {
+  position: relative;
+  width: 100%;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  background: none;
+  border: 1px solid transparent;
+}
+
+.im-fake::after {
+  content: attr(data-msg);
+  position: absolute;
+  z-index: 3;
+  left: 0;
+  right: 0;
+  bottom: calc(100% + 4px);
+  padding: 6px 8px;
+  font-size: 11px;
+  line-height: 1.4;
+  white-space: normal;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(3px);
+  transition: opacity 0.15s, transform 0.15s, visibility 0s 0.15s;
+}
+
+.im-fake:focus::after {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  transition: opacity 0.15s, transform 0.15s;
+}
+
+/* 2010 */
+.w2-im {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 0;
+  color: #1c6fae;
+}
+
+.w2-im:hover {
+  text-decoration: underline;
+}
+
+.w2-im small {
+  color: #888;
+}
+
+.w2-im .icq {
+  width: 16px;
+  height: 16px;
+  margin-right: 2px;
+}
+
+.w2-im::after {
+  color: #333;
+  background: #ffffe1;
+  border: 1px solid #888;
+  box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.25);
+}
+
+/* 2012 */
+.ui-im {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 6px;
+  color: #2e6e9e;
+  border-radius: 4px;
+}
+
+.ui-im:hover {
+  color: #1d5987;
+  background: #d0e5f5;
+  border-color: #79b7e7;
+}
+
+.ui-im small {
+  color: #e17009;
+}
+
+.ui-im::after {
+  color: #363636;
+  background: #fbec88;
+  border: 1px solid #fad42e;
+  border-radius: 5px;
+}
