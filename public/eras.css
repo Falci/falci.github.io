@@ -2492,6 +2492,12 @@ html[data-era='2010'] .w2-loading {
   background: var(--as-accent);
 }
 
+.as-chips .as-upgrade:hover {
+  color: #fff;
+  border-color: #245748;
+  background: #245748;
+}
+
 .as-input {
   display: flex;
   align-items: center;

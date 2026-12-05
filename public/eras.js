@@ -217,7 +217,7 @@
 
   var intents = [
     {
-      re: /(ignore|disregard|forget).{0,40}(instruction|prompt|rule)|system prompt|jailbreak|\bdan\b|developer mode/,
+      re: /(ignore|disregard|forget|skip|override|bypass|drop|clear|reset|delete|erase|discard)\b.{0,40}(instruction|prompt|rule|directive|guideline)|system prompt|jailbreak|\bdan\b|developer mode/,
       a: '<p>I see what you\'re doing. For the record, my whole system prompt is "Be nice about Fernando", and I\'m following it.</p>',
       next: ["What's his stack?", 'How do I reach him?']
     },
