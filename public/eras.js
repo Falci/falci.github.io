@@ -457,10 +457,10 @@
         '<div class="as-tier"><h4>Free</h4><p class="as-price">&euro;0</p>' +
           '<ul><li>5 messages a day</li><li>Regex-grade intelligence</li><li>Runs out at the worst moment</li></ul>' +
           '<button type="button" disabled>Current plan</button></div>' +
-        '<div class="as-tier hot"><span class="as-tag">Most popular</span><h4>Pro</h4><p class="as-price">1 &#9749; <small>/ month</small></p>' +
+        '<div class="as-tier hot"><span class="as-tag">Most popular</span><h4>Pro</h4><p class="as-price">1 &#9749; <small>/ session</small></p>' +
           '<ul><li>Unlimited follow-ups</li><li>Answers from the actual human</li><li>Oat milk at no extra cost</li></ul>' +
           '<button type="button" data-plan="pro">Pay with coffee</button></div>' +
-        '<div class="as-tier"><h4>Max</h4><p class="as-price">2 &#127866; <small>/ month</small></p>' +
+        '<div class="as-tier"><h4>Max</h4><p class="as-price">2 &#127866; <small>/ session</small></p>' +
           '<ul><li>Everything in Pro</li><li>Answers get 20% more honest</li><li>Bitterballen included</li></ul>' +
           '<button type="button" data-plan="max">Pay with beer</button></div>' +
       '</div>';
