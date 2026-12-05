@@ -98,13 +98,13 @@
     <nav class="tm" aria-label="Choose a design era">
       <span class="tm-label">View this site as it would look in</span>
       <ol class="tm-track">
-        <li><a href="#2010" data-era="2010"><b>2010</b><small>Web 2.0</small></a></li>
-        <li><a href="#2012" data-era="2012"><b>2012</b><small>jQuery UI</small></a></li>
-        <li><a href="#2014" data-era="2014"><b>2014</b><small>Bootstrap</small></a></li>
-        <li><a href="#2017" data-era="2017"><b>2017</b><small>Material</small></a></li>
-        <li><a href="#2021" data-era="2021"><b>2021</b><small>Tailwind</small></a></li>
-        <li><a href="#2025" data-era="2025"><b>2025</b><small>Vibe coded</small></a></li>
-        <li><a href="#2026" data-era="2026"><b>Now</b><small>Assistant</small></a></li>
+        <li style="--i:0"><a href="#2010" data-era="2010"><b>2010</b><small>Web 2.0</small></a></li>
+        <li style="--i:1"><a href="#2012" data-era="2012"><b>2012</b><small>jQuery UI</small></a></li>
+        <li style="--i:2"><a href="#2014" data-era="2014"><b>2014</b><small>Bootstrap</small></a></li>
+        <li style="--i:3"><a href="#2017" data-era="2017"><b>2017</b><small>Material</small></a></li>
+        <li style="--i:4"><a href="#2021" data-era="2021"><b>2021</b><small>Tailwind</small></a></li>
+        <li style="--i:5"><a href="#2025" data-era="2025"><b>2025</b><small>Vibe coded</small></a></li>
+        <li style="--i:6"><a href="#2026" data-era="2026"><b>Now</b><small>Assistant</small></a></li>
       </ol>
       <p class="tm-caption" aria-live="polite">
         <span data-for="2010">Back then: writing my first jQuery plugins</span>
@@ -116,6 +116,28 @@
         <span data-for="2026">Today: staff engineer at CNN / Warner Bros. Discovery</span>
       </p>
     </nav>
+
+    <!-- ============ FIRST VISIT: PICK AN ERA ============ -->
+    <div class="pk" role="dialog" aria-labelledby="pk-title" hidden>
+      <div class="pk-inner">
+        <p class="pk-kicker">falci.me &middot; Fernando Falci, Staff Software Engineer</p>
+        <h1 id="pk-title">Which version of this site do you want to see?</h1>
+        <p class="pk-sub">Same person, same CV, seven eras of web design. You can switch any time with the timeline above.</p>
+        <ol class="pk-grid">
+          <li><button type="button" data-era="2010"><span class="pk-shot s2010"><i></i><i></i><i></i></span><b>2010</b><small>Web 2.0</small></button></li>
+          <li><button type="button" data-era="2012"><span class="pk-shot s2012"><i></i><i></i><i></i></span><b>2012</b><small>jQuery UI</small></button></li>
+          <li><button type="button" data-era="2014"><span class="pk-shot s2014"><i></i><i></i><i></i></span><b>2014</b><small>Bootstrap</small></button></li>
+          <li><button type="button" data-era="2017"><span class="pk-shot s2017"><i></i><i></i><i></i></span><b>2017</b><small>Material</small></button></li>
+          <li><button type="button" data-era="2021"><span class="pk-shot s2021"><i></i><i></i><i></i></span><b>2021</b><small>Tailwind</small></button></li>
+          <li><button type="button" data-era="2025"><span class="pk-shot s2025"><i></i><i></i><i></i></span><b>2025</b><small>Vibe coded</small></button></li>
+          <li class="pk-now"><button type="button" data-era="2026"><span class="pk-shot s2026"><i></i><i></i><i></i></span><b>Now</b><small>Assistant</small><em>Latest</em></button></li>
+        </ol>
+        <p class="pk-actions">
+          <button type="button" class="pk-latest" data-era="2026">Just show me the latest</button>
+          <a href="/cv">or skip to the CV</a>
+        </p>
+      </div>
+    </div>
 
     <main>
       <!-- ============ 2010 · WEB 2.0 ============ -->
@@ -500,10 +522,10 @@
 
           <div class="as-dock">
             <div class="as-chips">
+              <button type="button">Show me older versions of this site</button>
               <button type="button">What's he working on now?</button>
               <button type="button">Is he a good fit for my team?</button>
               <button type="button">Draft an intro email to him</button>
-              <button type="button">What's his stack?</button>
             </div>
             <form class="as-input" action="#" autocomplete="off">
               <input type="text" name="q" placeholder="Ask a follow-up..." aria-label="Ask a follow-up about Fernando" maxlength="200" />

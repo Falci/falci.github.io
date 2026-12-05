@@ -24,6 +24,34 @@
     if (window.umami && animate) window.umami.track('era', { era: era });
   }
 
+  // ---- no era in the URL: let the visitor pick one ----
+  var picker = document.querySelector('.pk');
+  var picking = false;
+
+  function openPicker() {
+    picking = true;
+    current = null; // re-entering any era from here starts it fresh
+    links.forEach(function (a) { a.removeAttribute('aria-current'); });
+    root.classList.add('tm-picking', 'tm-intro');
+    picker.hidden = false;
+    picker.scrollTop = 0;
+    picker.querySelector('.pk-latest').focus({ preventScroll: true });
+  }
+
+  function closePicker(era) {
+    if (!picking) return;
+    picking = false;
+    root.classList.remove('tm-picking', 'tm-intro');
+    picker.hidden = true;
+    if (window.umami) window.umami.track('era-picker', { era: era });
+  }
+
+  // every pick goes through the URL, so Back returns to the picker
+  picker.addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-era]');
+    if (b) location.hash = b.dataset.era;
+  });
+
   function fromHash(animate) {
     setEra(location.hash.replace('#', ''), animate);
   }
@@ -31,9 +59,18 @@
   root.addEventListener('animationend', function (e) {
     if (e.animationName === 'tm-flash') root.classList.remove('tm-warp');
   });
-  window.addEventListener('hashchange', function () { fromHash(true); });
+  window.addEventListener('hashchange', function () {
+    var era = location.hash.replace('#', '');
+    if (!era) { openPicker(); return; }
+    closePicker(era);
+    fromHash(true);
+  });
 
   document.addEventListener('keydown', function (e) {
+    if (picking) {
+      if (e.key === 'Escape') location.hash = eras[eras.length - 1];
+      return;
+    }
     if (e.altKey || e.ctrlKey || e.metaKey) return;
     if (/input|textarea|select/i.test(e.target.tagName)) return;
     var i = eras.indexOf(current);
@@ -260,6 +297,15 @@
       next: ['What about blockchain?', 'Is he a good fit for my team?']
     },
     {
+      re: /older version|old version|time.?machine|other version|\beras?\b|redesign|old (site|website|design)|this (site|website|page) (in|back)|retro|history of (the|this) (site|web)/,
+      a: '<p>Sure. This site comes in 7 versions, one per web design era. Pick one:</p>' +
+        '<ul class="as-eras"><li><a href="#2010">2010 &middot; Web 2.0</a></li><li><a href="#2012">2012 &middot; jQuery UI</a></li>' +
+        '<li><a href="#2014">2014 &middot; Bootstrap</a></li><li><a href="#2017">2017 &middot; Material</a></li>' +
+        '<li><a href="#2021">2021 &middot; Tailwind</a></li><li><a href="#2025">2025 &middot; Vibe coded</a></li></ul>' +
+        '<p>Or use the timeline at the top, or the &larr; &rarr; keys.</p>',
+      next: ["What's he working on now?", "What's his stack?"]
+    },
+    {
       re: /^(hi|hello|hey|hola|ol[aá]|oi|yo|hallo|good (morning|afternoon|evening))\b/,
       a: "<p>Hi! I can answer questions about Fernando's work, his stack, or how to reach him.</p>",
       next: ["What's he working on now?", 'How do I reach him?']
@@ -271,7 +317,7 @@
     }
   ];
 
-  var pool = ["What's he working on now?", 'Is he a good fit for my team?', 'Draft an intro email to him', "What's his stack?",
+  var pool = ["What's he working on now?", 'Show me older versions of this site', 'Is he a good fit for my team?', 'Draft an intro email to him', "What's his stack?",
     'Where is he based?', 'How do I reach him?', 'Tell me about his experience', 'What about blockchain?', 'Is he available?', 'Tell me a joke'];
 
   function setChips(list) {
@@ -455,5 +501,8 @@
   });
 
   current = null;
-  fromHash(false);
+  // the Now page stays in the HTML underneath for crawlers and no-JS;
+  // the assistant only starts once Now is actually chosen
+  if (!location.hash.replace('#', '')) openPicker();
+  else fromHash(false);
 })();
